@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(composer create-project:*)",
+      "Bash(cp -r jesse-temp/* \"00-JESSE-INVENTORY-SEARCH/\")",
+      "Bash(cp jesse-temp/.* \"00-JESSE-INVENTORY-SEARCH/\")",
+      "Bash(cp /tmp/CLAUDE.md.bak \"D:/05-PERSONAL-PROJECTS/00-JESSE-INVENTORY-SEARCH/CLAUDE.md\")",
+      "Bash(rm -rf \"D:/05-PERSONAL-PROJECTS/jesse-temp\")",
+      "Bash(npm install:*)",
+      "Bash(npm ls:*)",
+      "Bash(composer require:*)",
+      "Bash(php artisan:*)",
+      "Bash(npx vite:*)"
+    ]
+  }
+}
